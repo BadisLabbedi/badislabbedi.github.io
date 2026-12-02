@@ -32,7 +32,9 @@
 @media screen and (min-width:761px){main{padding-top:65px}}
 
 .project-authors{font-size:16px;line-height:1.5;margin:4px 0 0}
-.project-links{position:relative;margin-top:6px}
-.project-links details{width:100%;margin:0;white-space:normal}
+.project-links{margin-top:6px}
+.project-links details{margin:0}
+.project-links summary{display:flex;gap:12px;align-items:baseline;width:fit-content}
+.project-links summary::before,.project-links summary::after{content:none}
+.project-links summary a{color:var(--link);font-family:var(--mono);font-size:13px;white-space:nowrap}
 .project-links details>p{width:auto;max-width:none;white-space:normal}
-.project-arxiv{position:absolute;top:0;left:100px;font-family:var(--mono);font-size:13px;line-height:1.5;color:var(--link);white-space:nowrap}
