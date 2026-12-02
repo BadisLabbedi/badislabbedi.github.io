@@ -32,3 +32,6 @@
 @media screen and (min-width:761px){main{padding-top:65px}}
 
 .project-authors{font-size:16px;line-height:1.5;margin:4px 0 0}.project-links{display:flex;align-items:flex-start;flex-wrap:nowrap;gap:12px;margin-top:6px}.project-links details,.project-arxiv{flex-shrink:0;white-space:nowrap}.project-links details{margin:0}.project-arxiv{font-family:var(--mono);font-size:13px;line-height:1.5;color:var(--link)}
+
+/* Keep the two paper links adjacent while allowing the expanded abstract to wrap below them. */
+.project-links details{flex:0 0 80px;white-space:normal}.project-links details>p{width:min(520px, calc(100vw - 80px));white-space:normal}
