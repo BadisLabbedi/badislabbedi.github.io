@@ -15,11 +15,12 @@
     applyTheme(dark);
     try { localStorage.setItem('portfolio-theme', dark ? 'dark' : 'light'); } catch (_) {}
   });
-  const abstractToggle = document.querySelector('.project-abstract-toggle');
-  const abstract = document.querySelector('#gravity-abstract');
-  abstractToggle.addEventListener('click', () => {
-    abstract.hidden = !abstract.hidden;
-    abstractToggle.setAttribute('aria-expanded', String(!abstract.hidden));
+  document.querySelectorAll('.project-abstract-toggle').forEach(abstractToggle => {
+    const abstract = document.getElementById(abstractToggle.getAttribute('aria-controls'));
+    abstractToggle.addEventListener('click', () => {
+      abstract.hidden = !abstract.hidden;
+      abstractToggle.setAttribute('aria-expanded', String(!abstract.hidden));
+    });
   });
   const toggle = document.querySelector('#menu-toggle');
   const sidebar = document.querySelector('#sidebar');
