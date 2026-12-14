@@ -18,7 +18,7 @@
   <script>
     try { if (localStorage.getItem('portfolio-theme') === 'dark') document.documentElement.dataset.theme = 'dark'; } catch (_) {}
   </script>
-  <script src="app.js?v=paper-links-separated" defer></script>
+  <script src="app.js?v=multiple-paper-abstracts" defer></script>
   <script data-goatcounter="https://badislabbedi.goatcounter.com/count"
           async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -80,14 +80,20 @@
         <h3 class="line-heading" id="research-heading">Research</h3>
         <p class="timeline-marker">2026</p>
         <article class="research-entry" id="conformal-field-theory">
-          <h4>Entanglement in Conformal Field Theory</h4>
+          <h4>Exact Entanglement Negativity in the Dirac CFT</h4>
           <p class="project-authors">Clay Córdova, Taeyeon Kim, <strong>BL</strong></p>
-          <p class="project-resource">[out in 2 days]</p>
+          <div class="project-links">
+            <div class="project-link-row"><button class="project-abstract-toggle" type="button" aria-expanded="false" aria-controls="negativity-abstract">[abstract]</button><a href="https://arxiv.org/abs/2612.18718" target="_blank" rel="noopener noreferrer">[2612.18718]</a></div>
+            <p id="negativity-abstract" class="project-abstract" hidden>We compute exactly the logarithmic negativity of two disjoint intervals in the massless Dirac conformal field theory and the self-dual compact boson at arbitrary cross ratio. Using parity lines and a folding construction, we express ordinary partial-transpose moments as finite products and evaluate their even-replica limit. The negativity decays exponentially with separation, while mutual information decays algebraically. In the crossed channel, chiral fermion parity organizes the positive and negative partial-transpose spectra into rescaled copies of a common spectrum. Both results agree with lattice calculations without fitted parameters.</p>
+          </div>
         </article>
         <article class="research-entry" id="entanglement">
-          <h4>Entanglement Entropy in Quantum Field Theory</h4>
+          <h4>Disjoint-Interval Entanglement in the Compact Boson</h4>
           <p class="project-authors">Clay Córdova, Taeyeon Kim, <strong>BL</strong></p>
-          <p class="project-resource">[out in 2 days]</p>
+          <div class="project-links">
+            <div class="project-link-row"><button class="project-abstract-toggle" type="button" aria-expanded="false" aria-controls="boson-abstract">[abstract]</button><a href="https://arxiv.org/abs/2612.18706" target="_blank" rel="noopener noreferrer">[2612.18706]</a></div>
+            <p id="boson-abstract" class="project-abstract" hidden>Entanglement of disconnected regions in the (1+1)-dimensional compact boson probes its momentum and winding sectors. We determine the vacuum mutual information of two intervals exactly for arbitrary cross ratio at squared radius η=2, with the self-dual point normalized to η=1. This theory is dual to a Dirac fermion with gauged fermion parity and describes the continuum limit of the critical XX spin chain. We derive the result directly from the reduced state using folding, fermionic triality, and an entropic certainty relation, and independently by analytic continuation of replica moments. More generally, we construct reduced density matrices on the modified Villain lattice with Dirichlet and Neumann entangling cuts exchanged by T-duality. This construction retains the compact sectors explicitly and reproduces the known integer Rényi entropies for any number of disjoint intervals. We also develop a large-radius expansion about the noncompact theory and obtain a one-dimensional integral for the quadratic variation of the two-interval mutual information in log η about the self-dual point.</p>
+          </div>
         </article>
         <article class="research-entry" id="quantum-gravity">
           <h4>2D Gravity from Mellin Averaging</h4>
